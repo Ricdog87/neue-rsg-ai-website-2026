@@ -58,7 +58,9 @@ export async function POST(req: Request) {
 
     // Optional: HubSpot Deal anlegen (no-op wenn Token fehlt)
     const hsToken = process.env.HUBSPOT_PRIVATE_TOKEN;
-    if (hsToken && customerEmail) {
+    // Käufe über app.rsg-ai.de verarbeitet die App selbst (eigener Webhook).
+    const isSelfServe = session.metadata?.product === 'rsg-selfserve-v1';
+    if (hsToken && customerEmail && !isSelfServe) {
       try {
         await fetch('https://api.hubapi.com/crm/v3/objects/deals', {
           method: 'POST',

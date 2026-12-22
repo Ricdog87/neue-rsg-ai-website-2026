@@ -12,10 +12,11 @@ export const metadata: Metadata = {
 
 export default function DatenschutzPage() {
   return (
-    <LegalLayout title="Datenschutzerklärung" updatedAt="Juni 2026">
+    <LegalLayout title="Datenschutzerklärung" updatedAt="Dezember 2026">
       <p>
-        Diese Datenschutzerklärung gilt für die Website www.rsg-ai.de und alle unter der
-        Marke <strong>{site.legal.brandName}</strong> angebotenen Leistungen.
+        Diese Datenschutzerklärung gilt für die Website www.rsg-ai.de, die Anwendung
+        app.rsg-ai.de und alle unter der Marke{' '}
+        <strong>{site.legal.brandName}</strong> angebotenen Leistungen.
         {' '}{site.legal.brandNote}
       </p>
 
@@ -103,6 +104,76 @@ export default function DatenschutzPage() {
         die USA erfolgt auf Grundlage der Standardvertragsklauseln.
       </p>
 
+      <h2 id="app">5a. Website-Check, Action-Report und RSG AI Suite (app.rsg-ai.de)</h2>
+      <p>
+        Unter app.rsg-ai.de bieten wir einen kostenlosen Website-Check, einen
+        kostenpflichtigen Action-Report und die RSG AI Suite an. Die Angebote richten
+        sich ausschließlich an Unternehmer.
+      </p>
+      <p>
+        <strong>Hosting.</strong> Die Anwendung läuft auf einem von uns selbst
+        betriebenen Server in Deutschland. Dieser Server führt keine
+        Zugriffsprotokolle mit IP-Adressen.
+      </p>
+      <p>
+        <strong>Auslieferung und Schutz (Cloudflare).</strong> Alle Aufrufe laufen
+        über das Netzwerk der Cloudflare, Inc., 101 Townsend Street, San Francisco, CA
+        94107, USA. Cloudflare verarbeitet dabei Ihre IP-Adresse, technische
+        Verbindungsdaten und die übertragenen Inhalte, um die Anwendung auszuliefern
+        und vor Angriffen zu schützen. Rechtsgrundlage ist unser berechtigtes
+        Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Mit
+        Cloudflare besteht ein Auftragsverarbeitungsvertrag. Die Übermittlung in die
+        USA erfolgt auf Grundlage des EU-US Data Privacy Framework, hilfsweise der
+        Standardvertragsklauseln.
+      </p>
+      <p>
+        <strong>Website-Check.</strong> Wir rufen die von Ihnen angegebene
+        Internetadresse ab und prüfen öffentlich zugängliche Inhalte. Adresse und
+        Prüfergebnis löschen wir nach 30 Tagen, sofern Sie keinen Action-Report
+        kaufen. Um Missbrauch zu verhindern, begrenzen wir die Zahl der Prüfungen pro
+        Anschluss. Dafür speichern wir einen aus Ihrer IP-Adresse berechneten Prüfwert
+        und löschen ihn gut eine Stunde nach der letzten Prüfung. Rechtsgrundlagen
+        sind Art. 6 Abs. 1 lit. b und f DSGVO.
+      </p>
+      <p>
+        <strong>Action-Report.</strong> Beim Kauf verarbeiten wir Ihre E-Mail-Adresse,
+        das Prüfergebnis und den erstellten Report, um den Vertrag zu erfüllen (Art. 6
+        Abs. 1 lit. b DSGVO). Die Bezahlung läuft über Stripe, siehe Abschnitt 5. Der
+        Download-Link ist sieben Tage gültig. Bestelldaten speichern wir, solange dies
+        für den Vertrag oder wegen gesetzlicher Aufbewahrungspflichten erforderlich
+        ist.
+      </p>
+      <p>
+        <strong>RSG AI Suite.</strong> Für Ihr Konto verarbeiten wir E-Mail-Adresse,
+        Unternehmensname, gebuchten Tarif und Abostatus (Art. 6 Abs. 1 lit. b DSGVO).
+        Die Anmeldung erfolgt mit einem Einmalcode per E-Mail, ein Passwort speichern
+        wir nicht. Nach der Anmeldung setzen wir technisch notwendige Cookies, damit
+        Sie angemeldet bleiben (§ 25 Abs. 2 Nr. 2 TDDDG).
+      </p>
+      <p>
+        Tragen Kunden in der Suite Daten ihrer Beschäftigten ein, etwa Namen für
+        Schulungsnachweise, verarbeiten wir diese im Auftrag des jeweiligen Kunden.
+        Verantwortlich ist dann der Kunde. Die öffentliche Zertifikatsprüfung zeigt
+        nur Gültigkeit und Datum, keinen Namen.
+      </p>
+      <p>
+        <strong>Datenbank und Anmeldung (Supabase).</strong> Datenbank und
+        Anmeldedienst betreibt für uns die Supabase Pte. Ltd., 65 Chulia Street
+        #38-02/03, OCBC Centre, Singapur 049513, als Auftragsverarbeiter. Die
+        Datenbank liegt in Frankfurt am Main. Soweit Zugriffe aus Ländern außerhalb
+        der EU erfolgen, gelten die Standardvertragsklauseln der EU-Kommission.
+      </p>
+      <p>
+        <strong>E-Mail-Versand (Brevo).</strong> Anmeldecodes und
+        Report-Benachrichtigungen versenden wir über die Brevo GmbH, Köpenicker Str.
+        126, 10179 Berlin, als Auftragsverarbeiter. Verarbeitet werden E-Mail-Adresse,
+        Inhalt und Zustellstatus. Versandprotokolle werden nach einem Monat gelöscht.
+        Öffnungen werden nur anonym gezählt und keiner Person zugeordnet.
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Setzt Brevo Unterauftragnehmer
+        außerhalb der EU ein, gelten das EU-US Data Privacy Framework oder
+        Standardvertragsklauseln.
+      </p>
+
       <h2>6. Cookies &amp; Tracking</h2>
       <p>
         Wir verwenden technisch notwendige Cookies, um grundlegende Funktionen der
@@ -117,7 +188,7 @@ export default function DatenschutzPage() {
         Nutzungsdaten wie aufgerufene Seiten, ungefährer Standort sowie Geräte- und
         Browser-Typ zur statistischen Reichweitenanalyse. Die IP-Adresse wird vor jeder
         Speicherung gekürzt (IP-Anonymisierung). Rechtsgrundlage ist Ihre Einwilligung
-        (Art. 6 Abs. 1 lit. a DSGVO i.&nbsp;V.&nbsp;m. § 25 Abs. 1 TTDSG). Dabei kann
+        (Art. 6 Abs. 1 lit. a DSGVO i.&nbsp;V.&nbsp;m. § 25 Abs. 1 TDDDG). Dabei kann
         eine Übermittlung in die USA erfolgen; Google LLC ist unter dem EU-US Data
         Privacy Framework zertifiziert. Ihre Einwilligung können Sie jederzeit mit
         Wirkung für die Zukunft über den Cookie-Banner widerrufen.
@@ -129,7 +200,7 @@ export default function DatenschutzPage() {
         Estland; Hosting in der EU). Plausible setzt keine Cookies, erstellt keine
         geräteübergreifenden Profile und speichert keine personenbezogenen Daten oder
         IP-Adressen — die Erfassung erfolgt vollständig anonymisiert und aggregiert. Da kein
-        Zugriff auf Ihr Endgerät i.&nbsp;S.&nbsp;d. § 25 TTDSG erfolgt und keine
+        Zugriff auf Ihr Endgerät i.&nbsp;S.&nbsp;d. § 25 TDDDG erfolgt und keine
         personenbezogenen Daten verarbeitet werden, ist hierfür keine Einwilligung
         erforderlich; Rechtsgrundlage ist unser berechtigtes Interesse an einer datensparsamen
         Reichweitenmessung (Art. 6 Abs. 1 lit. f DSGVO).

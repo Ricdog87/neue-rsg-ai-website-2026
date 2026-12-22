@@ -14,6 +14,11 @@ import { NextResponse } from 'next/server';
 
 export const runtime = 'nodejs'; // Webhook braucht Node-Runtime (raw body)
 
+// HubSpot-Pipeline „RSG AI Vertrieb“, Phase „Umsetzung“: bezahlt, Einrichtung steht an.
+// Die Pipeline „default“ ist das Recruiting-Archiv.
+const HUBSPOT_PIPELINE = '3535347914';
+const HUBSPOT_STAGE_UMSETZUNG = '4841369803';
+
 export async function POST(req: Request) {
   const secret = process.env.STRIPE_SECRET_KEY;
   const webhookSecret = process.env.STRIPE_WEBHOOK_SECRET;
@@ -62,7 +67,7 @@ export async function POST(req: Request) {
     const isSelfServe = session.metadata?.product === 'rsg-selfserve-v1';
     if (hsToken && customerEmail && !isSelfServe) {
       try {
-        await fetch('https://api.hubapi.com/crm/v3/objects/deals', {
+        const res = await fetch('https://api.hubapi.com/crm/v3/objects/deals', {
           method: 'POST',
           headers: {
             authorization: `Bearer ${hsToken}`,
@@ -71,13 +76,16 @@ export async function POST(req: Request) {
           body: JSON.stringify({
             properties: {
               dealname: `Voice ${tier.toUpperCase()} · ${customerEmail}`,
-              pipeline: 'default',
-              dealstage: 'closedwon',
+              pipeline: HUBSPOT_PIPELINE,
+              dealstage: HUBSPOT_STAGE_UMSETZUNG,
+              marke: 'RSG AI',
+              quellkanal: 'Website / Inbound',
               amount: String(session.amount_total ? session.amount_total / 100 : 0),
               description: `Stripe-Checkout · ${tier} · ${billing} · Session ${session.id}`,
             },
           }),
         });
+        if (!res.ok) console.error('[stripe-webhook] HubSpot-Deal nicht angelegt', res.status);
       } catch {
         // Don't fail webhook because HubSpot is down
       }

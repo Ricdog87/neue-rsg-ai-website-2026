@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function AgbPage() {
   return (
-    <LegalLayout title="Allgemeine Geschäftsbedingungen" updatedAt="Juni 2026">
+    <LegalLayout title="Allgemeine Geschäftsbedingungen" updatedAt="Dezember 2026">
       <p>
         Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge zwischen
         der <strong>{site.legal.company}</strong> (nachfolgend „RSG"), die unter der
@@ -73,6 +73,48 @@ export default function AgbPage() {
         stellt diese Bedingungen im Onboarding bereit und dokumentiert die Annahme. Rechte
         an der fonio-Plattform einschließlich dort hinterlegter Prompts und
         Wissensdatenbanken verbleiben bei fonio bzw. deren Lizenzgebern (§ 9).
+      </p>
+
+      <h2 id="online">§ 3b Online-Leistungen unter app.rsg-ai.de</h2>
+      <p>
+        Für den Action-Report und die RSG AI Suite, die der Kunde online unter
+        app.rsg-ai.de bestellt, gelten ergänzend die folgenden Regelungen. Sie gehen
+        den übrigen Bestimmungen dieser AGB vor, soweit sie davon abweichen.
+      </p>
+      <p>
+        <strong>Vertragsschluss.</strong> Die Darstellung der Leistungen ist noch kein
+        bindendes Angebot. Der Kunde gibt sein Angebot ab, indem er den Bezahlvorgang
+        abschließt. Der Vertrag kommt zustande, sobald RSG den Report bereitstellt
+        oder den Zugang zur Suite freischaltet.
+      </p>
+      <p>
+        <strong>Preise und Zahlung.</strong> Es gelten die bei der Bestellung
+        angezeigten Nettopreise zuzüglich der gesetzlichen Umsatzsteuer. Die Zahlung
+        ist sofort fällig und erfolgt per Karte über den Zahlungsdienstleister Stripe.
+        Der Kunde erhält die Rechnung elektronisch.
+      </p>
+      <p>
+        <strong>Action-Report.</strong> Der Report beruht auf einer automatisierten
+        technischen Prüfung öffentlich zugänglicher Inhalte zum Zeitpunkt des Abrufs.
+        Er ist eine Momentaufnahme und keine Rechtsberatung. Der Download-Link ist
+        sieben Tage gültig. Danach stellt RSG den Report auf Anfrage erneut bereit,
+        solange er gespeichert ist. Die mitgelieferten Dateien prüft der Kunde vor dem
+        Einsatz auf seiner Website.
+      </p>
+      <p>
+        <strong>RSG AI Suite.</strong> Die Suite wird als monatliches oder jährliches
+        Abonnement angeboten. Es verlängert sich jeweils um denselben Zeitraum, wenn
+        der Kunde nicht vorher kündigt. Die Kündigung ist jederzeit zum Ende des
+        laufenden Zeitraums über die Abo-Verwaltung im Dashboard oder in Textform
+        möglich. Die Frist aus § 10 Satz 1 gilt nicht. Bereits gezahlte Entgelte für
+        den laufenden Zeitraum werden nicht erstattet; das Recht zur außerordentlichen
+        Kündigung bleibt unberührt.
+      </p>
+      <p>
+        Schulungsnachweise der Suite dokumentieren die Teilnahme an einem Kurs. Sie
+        ersetzen keine rechtliche Prüfung, ob der Kunde seine Pflichten aus der
+        KI-Verordnung erfüllt. Gibt der Kunde personenbezogene Daten seiner
+        Beschäftigten ein, gilt § 8.
       </p>
 
       <h2>§ 4 Mitwirkungspflichten des Kunden</h2>
